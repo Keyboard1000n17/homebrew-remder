@@ -6,7 +6,7 @@ class Remder < Formula
   version "1.1"
   license "GPL-3.0-or-later"
 
-  os ""
+  os_name ""
   arch ""
 
   checksums = URI.open("https://github.com/Keyboard1000n17/remder/releases/download/v#{version}/checksums.txt", &:read)
@@ -14,11 +14,11 @@ class Remder < Formula
   .map { |line| line.split(/\s+/, 2) }
 
   on_macos do
-    os "darwin"
+    os_name "darwin"
   end
 
   on_linux do
-    os "linux"
+    os_name "linux"
   end
 
   on_arm do
@@ -29,8 +29,8 @@ class Remder < Formula
     arch "x64"
   end
 
-  url "https://github.com/Keyboard1000n17/remder/releases/download/v#{version}/remder-#{os}-#{arch}"
-  sha256 checksums.find { |checksum| checksum[1] == "remder-#{os}-#{arch}" }
+  url "https://github.com/Keyboard1000n17/remder/releases/download/v#{version}/remder-#{os_name}-#{arch}"
+  sha256 checksums.find { |checksum| checksum[1] == "remder-#{os_name}-#{arch}" }
 
   def install
     bin.install cached_download => "remder"
