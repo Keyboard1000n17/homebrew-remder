@@ -9,7 +9,7 @@ class Remder < Formula
   on_macos do
     on_arm do
       url "https://github.com/Keyboard1000n17/remder/releases/download/remder-v#{version}/remder-darwin-arm64"
-      sha256 "65e3c47bd4e600323db8e1325a28682d7cd8ae9e9ca3198915fa06076a750af6  "
+      sha256 "65e3c47bd4e600323db8e1325a28682d7cd8ae9e9ca3198915fa06076a750af6"
     end
     on_intel do
       url "https://github.com/Keyboard1000n17/remder/releases/download/remder-v#{version}/remder-darwin-x64"
