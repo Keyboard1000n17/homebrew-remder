@@ -30,7 +30,7 @@ class Remder < Formula
   end
 
   url "https://github.com/Keyboard1000n17/remder/releases/download/v#{version}/remder-#{os}-#{arch}"
-  sha256 checksums.find( |checksum| checksum[1] == "remder-#{os}-#{arch}" )
+  sha256 checksums.find { |checksum| checksum[1] == "remder-#{os}-#{arch}" }
 
   def install
     bin.install cached_download => "remder"
