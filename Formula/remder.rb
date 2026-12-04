@@ -6,8 +6,6 @@ class Remder < Formula
   version "1.1"
   license "GPL-3.0-or-later"
 
-remder-linux-x64
-
   on_macos do
     on_arm do
       url "https://github.com/Keyboard1000n17/remder/releases/download/remder-v#{version}/remder-darwin-arm64"
